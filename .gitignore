@@ -24,3 +24,6 @@ plugin-usage-audit.php
 
 # Local audit output
 docs/archive/schema-audit-*.json
+
+# Site plugin-usage exports
+docs/plugin-usage-*.csv
